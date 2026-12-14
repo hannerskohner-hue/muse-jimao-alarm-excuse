@@ -1,3 +1,5 @@
+"""Write the alarm clock's one-line excuse to entry.txt."""
+
 import os
 
 TEXT = (
